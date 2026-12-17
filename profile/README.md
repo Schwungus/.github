@@ -1,5 +1,3 @@
-# Schwungus
-
 ![Schwungus](/assets/logo.png)
 
 ## Hall of Fame
