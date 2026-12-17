@@ -1,4 +1,4 @@
-<span style="display:block;text-align:center"><img src="/assets/logo.png" alt="Schwungus" width="60%"></span>
+<p align="center" width="100%"><img src="/assets/logo.png" alt="Schwungus" width="60%"></p>
 
 We're a team of easygoing programmers:
 
